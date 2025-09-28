@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ==================================
+                   custom CSS
+    ==================================== -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- ==================================
+                   Remix Icons
+    ==================================== -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <title>PORTFOLIO</title>
+    <style>
+      /* Additional styles for the three profile images */
+      .profile-images-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+      }
+      
+      .profile-image-btn {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        transition: transform 0.3s ease;
+        width: 120px;
+        text-align: center;
+      }
+      
+      .profile-image-btn:hover {
+        transform: scale(1.05);
+      }
+      
+      .profile-image-btn img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: var(--shadow);
+        margin-bottom: 8px;
+      }
+      
+      .profile-image-btn span {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--color-text);
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ==================================
+                    NAVBAR
+    ==================================== -->
+    <nav>
+      <div class="container nav-container">
+        <a href="#" class="logo"><span>WELCOME</span></a>
+        <ul class="navlist">
+          <li><a href="#home">home</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+        <div class="nav-icons">
+          <div id="theme-btn" class="ri-moon-line"></div>
+          <div id="menu-btn" class="ri-menu-line"></div>
+        </div>
+      </div>
+    </nav>
+    <!-- ==================================
+                  HOME SECTION
+    ==================================== -->
+    <section class="home" id="home">
+      <div class="container home-container">
+        <div class="left">
+          <h1><span>OUR PORTFOLIO</span></h1>
+          <h3>Hi, It's US</h3>
+          <!-- you can edit multiple-text into ( /assets/js/script.js ), then search and edit strings in TYPED Js  -->
+          <h3>And I'm <span class="multiple-text"></span></h3>
+          
+          <div class="social-icons-container">
+            <div class="social-icons">
+              <a href="https://www.instagram.com/" target="_blank"><i class="ri-instagram-line"></i></a>
+              <a href="https://x.com/" target="_blank"><i class="ri-twitter-line"></i></a>
+              <a href="https://www.youtube.com/watch?v=LjhCEhWiKXk" target="_blank"><i class="ri-youtube-line"></i></a>
+              <a href="https://www.facebook.com/" target="_blank"><i class="ri-facebook-line"></i></a>
+            </div>
+            <button class="btn overlay" id="btn">
+              <span>Hello</span>
+            </button>
+          </div>
+        </div>
+        <div class="right">
+          <!-- add your home or profile photo in src from assets/images/  -->
+          <img src="OUR PORTFOLIO.png" alt="" />
+        </div>
+      </div>
+      <audio id="audio" autoplay loop>
+        <source src="ssstik.io_1742013395805.mp" type="audio/mpeg">
+      </audio>
+    </section>
+    <!-- ==================================
+                  ABOUT SECTION
+    ==================================== -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <div class="left">
+          <!-- Three profile images in horizontal layout -->
+          <div class="profile-images-container">
+            <button class="profile-image-btn" onclick="window.location.href='page1.html'">
+              <img src="Picture1.png" alt="Profile 1">
+              <span><b>Nestle</span></b>  
+            </button>
+            <button class="profile-image-btn" onclick="window.location.href='page2.html'">
+              <img src="Picture2.jpg" alt="Profile 2">
+              <span><b>Grace</span></b>
+            </button>
+            <button class="profile-image-btn" onclick="window.location.href='page3.html'">
+              <img src="Picture3.jpg" alt="Profile 3">
+              <span><b>Kaye</span></b>
+            </button>
+          </div>
+        </div>
+        <div class="right">
+          <div class="title">
+            <h2>About <span>Us</span></h2>
+          </div>
+          <h3>
+            Read Bellow to Know More About Us
+          </h3>
+          <p>
+            We are a group of three passionate learners united by curiosity and determination. With only three members, we worked together to create this portfolio, proving that teamwork and dedication can achieve meaningful results. Each of us brings unique strengths — from design, content creation, to styling and debugging — but what truly defines us is our eagerness to learn, improve, and grow.
+We may be beginners, but we are driven by the belief that every step forward is progress. Together, we face challenges with creativity, patience, and persistence. Our journey does not stop here; this project is just the start of greater opportunities ahead.
+<br>
+✨ <i> “Three learners, one goal — to grow, create, and succeed together.” </i>
+          </br>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================================
+                SERVICE SECTION
+    ==================================== -->
+    
+     <!-- ==================================
+                PORTFOLIO SECTION
+    ==================================== -->
+    
+   <!-- ==================================
+                CONTACT SECTION
+   ==================================== -->
+   <section class="contact" id="contact">
+    <div class="title">
+        <h2>Contact <span>Us</span></h2>
+    </div>
+    <div class="contact-content">
+        <div class="row">
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-home-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Address</h4>
+                  <span>Nangka Consolacion, Cebu.</span>
+              </div>
+          </div>
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-phone-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Phone Number</h4>
+                  <span>09932586476 / 09603136228 / 09950289513</span>
+              </div>
+          </div>
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-mail-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Email Address</h4>
+                  <span>tantuanaleshiakaye@gmail.com</span>
+              </div>
+          </div>
+        </div>
+        <div class="row">
+          <form id="contact-form" class="contact-form">
+              <div class="form-box">
+                  <input type="text" id="fullName" name="fullName" placeholder="Enter Your Name" required>
+              </div>
+              <div class="form-box">
+                  <input type="email" id="emailAddress" name="emailAddress" placeholder="Enter Your Email" required>
+              </div>
+              <div class="form-box">
+                  <input type="text" id="emailSubject" name="emailSubject" placeholder="Email Subject" required>
+              </div>
+              <div class="form-box">
+                  <textarea name="message" id="message" cols="10" rows="10" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="btn overlay">
+                  <span>Send Message</span>
+              </button>
+          </form>
+      </div>
+    </div>
+   </section>
+   <!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+    // Initialize EmailJS with your user ID
+    (function() {
+        emailjs.init("kojLNTkOwApKIH60q"); // Replace with your actual EmailJS user ID
+    })();
+</script>
+<!-- Your custom script -->
+<script src="js/contact-form.js"></script>
+
+    <!-- ==================================
+                   Scroll Reveal
+    ==================================== -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- ==================================
+                   Typed Js
+    ==================================== -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- ==================================
+                   custom Js
+    ==================================== -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
